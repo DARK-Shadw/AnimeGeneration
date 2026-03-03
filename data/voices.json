@@ -1,0 +1,24 @@
+{
+  "narrator": {
+    "voice_name": "en-US-GuyNeural",
+    "rate": "-5%",
+    "pitch": "-5%",
+    "style": "narration-professional"
+  },
+  "male_voices": [
+    {"name": "en-US-AndrewMultilingualNeural", "gender": "male", "age": "young_adult"},
+    {"name": "en-US-BrianMultilingualNeural", "gender": "male", "age": "young_adult"},
+    {"name": "en-US-GuyNeural", "gender": "male", "age": "adult"},
+    {"name": "en-US-DavisNeural", "gender": "male", "age": "adult"},
+    {"name": "en-US-JasonNeural", "gender": "male", "age": "adult"},
+    {"name": "en-US-TonyNeural", "gender": "male", "age": "elder"}
+  ],
+  "female_voices": [
+    {"name": "en-US-AnaNeural", "gender": "female", "age": "child"},
+    {"name": "en-US-JennyNeural", "gender": "female", "age": "young_adult"},
+    {"name": "en-US-AriaNeural", "gender": "female", "age": "young_adult"},
+    {"name": "en-US-SaraNeural", "gender": "female", "age": "young_adult"},
+    {"name": "en-US-NancyNeural", "gender": "female", "age": "adult"},
+    {"name": "en-US-MichelleNeural", "gender": "female", "age": "adult"}
+  ]
+}

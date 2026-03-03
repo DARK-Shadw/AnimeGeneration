@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+venv/
+
+# Environment
+.env
+
+# Workdir (runtime output)
+workdir/
+
+# Test outputs (generated images, videos, audio — large binary files)
+test_*_output/
+test_tts_calibration/
+test_*.png
+
+# IDE / Claude
+.vscode/
+.idea/
+.claude/
+
+# Node
+node_modules/
+.next/
+
+# OS
+.DS_Store
+Thumbs.db

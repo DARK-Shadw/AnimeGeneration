@@ -1,0 +1,13 @@
+{
+  "static": {"description": "No camera movement"},
+  "zoom_in_slow": {"description": "Slow zoom into subject, good for dramatic reveals"},
+  "zoom_in_fast": {"description": "Fast zoom for impact moments"},
+  "zoom_out": {"description": "Pull back to reveal setting"},
+  "pan_left": {"description": "Horizontal pan left, good for revealing scenes"},
+  "pan_right": {"description": "Horizontal pan right"},
+  "pan_up": {"description": "Vertical pan up, good for tall structures"},
+  "pan_down": {"description": "Vertical pan down, good for reveal from sky"},
+  "dolly_in": {"description": "Forward movement toward subject"},
+  "tilt": {"description": "Tilting camera angle"},
+  "shake": {"description": "Camera shake for impact/action"}
+}

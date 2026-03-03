@@ -1,0 +1,270 @@
+{
+  "episode_title": "The Defiant Disciple",
+  "emotional_arc": "A young disciple's passionate defiance against perceived injustice, leading to the revelation of his personal motivation, and culminating in the ominous introduction of a powerful, indifferent antagonist.",
+  "scenes": [
+    {
+      "scene_id": "SC01",
+      "setting": "A grand, opulent hall with high ceilings, ornate pillars, and intricate carvings. Soft, diffused light filters through unseen windows high above, creating dust motes in the air. A raised platform with a main seat is at the far end.",
+      "mood": "dramatic | tense | confrontational",
+      "time_of_day": "morning",
+      "bgm_suggestion": "Tense orchestral strings, slowly building in intensity with underlying low brass, transitioning to a silent, held note before a dramatic reveal.",
+      "transition_in": "fade_black",
+      "cuts": [
+        {
+          "cut_id": "C01",
+          "shot_type": "medium_close_up",
+          "camera_movement": "FIX",
+          "duration_sec": 3.5,
+          "characters_present": [
+            "Ye Chen"
+          ],
+          "focal_character": "Ye Chen",
+          "dialogue": {
+            "speaker": "Ye Chen",
+            "text": "Is this the true face of the Taixuan Holy Land, one of the six Sacred Lands of the Eastern Desolate? You bully the weak to curry favor with the strong, and don't even feel ashamed for pushing your daughter into a pit of fire?!",
+            "emotion": "angry",
+            "delivery": "shout",
+            "is_narration": false,
+            "is_inner_thought": false,
+            "is_offscreen": false
+          },
+          "action_description": "A young man's back is to the camera, his shoulders tense and slightly hunched forward in anger. His fists are clenched tightly at his sides. Dust motes visible in the warm light.",
+          "image_prompt": "Medium close-up from behind a young man with short, messy jet black hair, dressed in white inner sect disciple robes with silver trim. His back is to the viewer, shoulders tensed. His fists are clenched. Soft, warm light from an unseen source illuminates dust particles in the air. The background is a blurred, grand hall with ornate pillars.",
+          "video_prompt": "Subtle dust particles float in the air. The young man's shoulders subtly rise and fall with his angry breathing. No camera movement.",
+          "effects": [],
+          "emotional_beat": "setup",
+          "transition_out": "cut"
+        },
+        {
+          "cut_id": "C02",
+          "shot_type": "medium",
+          "camera_movement": "T.U.",
+          "duration_sec": 4.0,
+          "characters_present": [
+            "Ye Chen"
+          ],
+          "focal_character": "Ye Chen",
+          "dialogue": {
+            "speaker": "Ye Chen",
+            "text": "From the beginning to the end, not once did you consider asking the Taixuan Holy Maiden for her opinion? Today, I will ask for justice on her behalf!",
+            "emotion": "determined",
+            "delivery": "shout",
+            "is_narration": false,
+            "is_inner_thought": false,
+            "is_offscreen": false
+          },
+          "action_description": "The camera slowly tracks in to reveal the young man's face. His expression is intense and unyielding, amber eyes blazing. His chest heaves slightly.",
+          "image_prompt": "Medium shot of a young man with jet black short messy hair and side-swept bangs, deep amber eyes, and fair skin, dressed in white inner sect disciple robes with silver trim. His expression is determined and intense, jaw set. His fists are clenched. He stands in the center of a grand, blurred hall. Warm, soft light illuminates his face from the front-left.",
+          "video_prompt": "Camera slowly tracks in on the young man's face. His chest subtly heaves with emotion. Hair subtly sways with his movement. Dust motes drift gently.",
+          "effects": [],
+          "emotional_beat": "rising_tension",
+          "transition_out": "cut"
+        },
+        {
+          "cut_id": "C03",
+          "shot_type": "close_up",
+          "camera_movement": "SHAKE",
+          "duration_sec": 2.5,
+          "characters_present": [],
+          "focal_character": null,
+          "dialogue": {
+            "speaker": "Narrator",
+            "text": "WHAT AUDACITY?! How dare a mere Inner Sect Disciple dare confront the Holy Lord? You must be tired of living!",
+            "emotion": "angry",
+            "delivery": "shout",
+            "is_narration": false,
+            "is_inner_thought": false,
+            "is_offscreen": true
+          },
+          "action_description": "The camera quickly cuts to a close-up of a stern, middle-aged man's face, his eyes wide with rage. His hand is clenched into a fist, trembling slightly. The image shakes with his anger.",
+          "image_prompt": "Close-up of a stern, middle-aged man with short, dark hair and sharp, angry eyes. His face is flushed with rage, veins visible on his temple. His hand, with short, thick fingers, is clenched into a fist. Harsh, dramatic lighting from above casts shadows, emphasizing his fury. The background is a blurred, dark interior.",
+          "video_prompt": "The image shakes subtly to emphasize anger. The man's jaw is clenched, and his fist trembles slightly. A subtle red tint washes over the scene momentarily.",
+          "effects": [
+            "screen_shake"
+          ],
+          "emotional_beat": "tension_peak",
+          "transition_out": "cut"
+        },
+        {
+          "cut_id": "C04",
+          "shot_type": "medium_wide",
+          "camera_movement": "PAN_LEFT",
+          "duration_sec": 4.0,
+          "characters_present": [],
+          "focal_character": null,
+          "dialogue": {
+            "speaker": "Narrator",
+            "text": "Did this Ye Chen lose his mind? Where did he get the guts to spew all that nonsense in the Holy Lord's face?",
+            "emotion": "mocking",
+            "delivery": "whisper",
+            "is_narration": false,
+            "is_inner_thought": false,
+            "is_offscreen": true
+          },
+          "action_description": "The camera pans slowly across a group of blurred, generic figures in the hall, their faces mostly obscured or in shadow, some whispering and pointing. Their body language conveys disdain and amusement.",
+          "image_prompt": "Medium wide shot of a section of a grand hall. In the midground, a group of indistinct, generic figures, some in disciple robes, others in guest attire, are huddled together, whispering. Their faces are partially obscured by shadow or turned away, but their body language suggests gossip and disdain. Some point vaguely towards the center of the hall. The background is a blurred, ornate wall. Dim, ambient lighting.",
+          "video_prompt": "Camera slowly pans left across the whispering figures. Subtle head turns and hand gestures among the crowd. A low, murmuring sound effect (SE: crowd murmuring) plays.",
+          "effects": [],
+          "emotional_beat": "falling_action",
+          "transition_out": "cut"
+        },
+        {
+          "cut_id": "C05",
+          "shot_type": "medium_close_up",
+          "camera_movement": "T.U.",
+          "duration_sec": 5.0,
+          "characters_present": [
+            "Taixuan Holy Lord"
+          ],
+          "focal_character": "Taixuan Holy Lord",
+          "dialogue": {
+            "speaker": "Taixuan Holy Lord",
+            "text": "You are Ye Chen, right? I remember you — you are from a small place in the Azure Territory. After crossing through a hundred dynasties, you finally became a disciple of my Taixuan Holy Land…",
+            "emotion": "cold",
+            "delivery": "monotone",
+            "is_narration": false,
+            "is_inner_thought": false,
+            "is_offscreen": false
+          },
+          "action_description": "The camera slowly tracks up from the ornate golden and white robes, past a powerful chest, to the face of a middle-aged man. His golden glowing eyes slowly open, emitting a subtle, divine light. A terrifying pressure seems to emanate from him.",
+          "image_prompt": "Medium close-up of a middle-aged man with dark brown hair tied in a topknot, warm bronze skin, and an imposing build, wearing ornate golden and white holy lord ceremonial robes with dragon motifs. His golden glowing eyes are half-closed, then slowly opening, with subtle divine rays of light flickering. A stern, authoritative expression. Dramatic lighting from above highlights his features, casting parts of his face in shadow. The background is a blurred, luxurious platform.",
+          "video_prompt": "Camera slowly tracks up, revealing the man's face. His golden eyes slowly open, emitting a soft, golden glow that pulses gently. Subtle golden aura flows around his figure. The air around him shimmers slightly.",
+          "effects": [
+            "glow"
+          ],
+          "emotional_beat": "tension_peak",
+          "transition_out": "cut"
+        },
+        {
+          "cut_id": "C06",
+          "shot_type": "close_up",
+          "camera_movement": "FIX",
+          "duration_sec": 3.0,
+          "characters_present": [
+            "Ye Chen"
+          ],
+          "focal_character": "Ye Chen",
+          "dialogue": {
+            "speaker": "Ye Chen",
+            "text": "Holy Lord, I merely want to ask for justice for the Holy Maiden; I can't watch her fall into a pit of fire like this…",
+            "emotion": "determined",
+            "delivery": "normal",
+            "is_narration": false,
+            "is_inner_thought": false,
+            "is_offscreen": false
+          },
+          "action_description": "Close-up on the young man's face. Cold sweat drips down his temple, but his amber eyes remain resolute, unwavering under pressure.",
+          "image_prompt": "Close-up of a young man with jet black short messy hair and side-swept bangs. Cold sweat drips down his fair-skinned temple. His deep amber eyes are focused and unyielding, despite the visible strain. His expression is determined. Harsh, dramatic lighting from above casts a shadow over part of his face, emphasizing the sweat. The background is blurred into a dark, indistinct mass.",
+          "video_prompt": "A single bead of sweat slowly drips down the young man's temple. His eyes remain fixed, unwavering. Subtle trembling in his lower lip.",
+          "effects": [],
+          "emotional_beat": "rising_tension",
+          "transition_out": "cut"
+        },
+        {
+          "cut_id": "C07",
+          "shot_type": "over_shoulder",
+          "camera_movement": "PAN_RIGHT",
+          "duration_sec": 5.0,
+          "characters_present": [
+            "Ye Chen",
+            "Holy Maiden"
+          ],
+          "focal_character": "Holy Maiden",
+          "dialogue": {
+            "speaker": "Narrator",
+            "text": "While speaking, Ye Chen's gaze unconsciously fell upon a woman in front of him. The woman had graceful and gorgeous features. With eyes that rippled like autumn water, and willow-like eyebrows…",
+            "emotion": "neutral",
+            "delivery": "normal",
+            "is_narration": true,
+            "is_inner_thought": false,
+            "is_offscreen": false
+          },
+          "action_description": "From an over-shoulder perspective of the young man, the camera slowly pans right, following his gaze, to reveal a woman in an elegant green silk dress. Her expression is calm and ethereal, almost detached.",
+          "image_prompt": "Over-shoulder shot from behind a young man with jet black hair, looking towards the right. In the midground, a young woman with long, flowing black hair adorned with a jade hairpin, gentle brown eyes that ripple like autumn water, and porcelain skin. She wears an elegant green silk dress with fluttering sleeves. Her expression is ethereal and calm, like a fairy. Soft, glowing light illuminates her from the front, creating a subtle halo. Shallow depth of field, blurring the foreground young man and the background.",
+          "video_prompt": "Camera slowly pans right, revealing the elegant woman. Her silk dress subtly flutters. Her expression remains serene. Subtle dust particles catch the light around her.",
+          "effects": [
+            "glow",
+            "sparkle"
+          ],
+          "emotional_beat": "revelation",
+          "transition_out": "cut"
+        },
+        {
+          "cut_id": "C08",
+          "shot_type": "medium_close_up",
+          "camera_movement": "FIX",
+          "duration_sec": 3.0,
+          "characters_present": [
+            "Taixuan Holy Lord"
+          ],
+          "focal_character": "Taixuan Holy Lord",
+          "dialogue": {
+            "speaker": "Taixuan Holy Lord",
+            "text": "Pit of fire? What bold words…",
+            "emotion": "cold",
+            "delivery": "monotone",
+            "is_narration": false,
+            "is_inner_thought": false,
+            "is_offscreen": false
+          },
+          "action_description": "The middle-aged man's expression darkens, a subtle frown deepening on his face. His golden eyes narrow slightly.",
+          "image_prompt": "Medium close-up of a middle-aged man with dark brown hair and warm bronze skin, wearing ornate golden and white robes. His golden eyes are narrowed slightly, and his stern, authoritative expression has deepened into a subtle frown of disapproval. Dramatic lighting from the side casts harsh shadows, emphasizing the shift in his mood. The background is a blurred, dark interior.",
+          "video_prompt": "A subtle frown deepens on the man's face. His eyes narrow. The ambient light seems to dim slightly.",
+          "effects": [],
+          "emotional_beat": "falling_action",
+          "transition_out": "cut"
+        },
+        {
+          "cut_id": "C09",
+          "shot_type": "wide",
+          "camera_movement": "DOLLY_RIGHT",
+          "duration_sec": 3.5,
+          "characters_present": [],
+          "focal_character": null,
+          "dialogue": {
+            "speaker": "Narrator",
+            "text": "I think he really wants to die today. Once that Young Lord is angered by him, I worry that our entire Taixuan Holy Land might get implicated.",
+            "emotion": "scared",
+            "delivery": "trembling",
+            "is_narration": false,
+            "is_inner_thought": false,
+            "is_offscreen": true
+          },
+          "action_description": "The camera dollies right, showing a wider view of the hall. Several generic disciples and guests exchange worried glances, some shaking their heads in contempt or fear. Their gazes subtly shift towards an unseen figure on the platform.",
+          "image_prompt": "Wide shot of a section of the grand hall. In the midground, various generic figures in disciple robes and noble attire are gathered, some shaking their heads, others exchanging worried or contemptuous glances. Their faces are a mix of fear and disdain. Their gazes are directed towards the right side of the frame, hinting at an important figure off-screen. The background shows more of the ornate hall. Soft, ambient light.",
+          "video_prompt": "Camera dollies slowly right. The generic figures subtly shift their weight, shake their heads, and cast worried glances. A low, uneasy murmur (SE: uneasy murmuring) fills the air.",
+          "effects": [
+            "vignette"
+          ],
+          "emotional_beat": "rising_tension",
+          "transition_out": "cut"
+        },
+        {
+          "cut_id": "C10",
+          "shot_type": "close_up",
+          "camera_movement": "PAN_RIGHT",
+          "duration_sec": 6.0,
+          "characters_present": [
+            "Gu Changge"
+          ],
+          "focal_character": "Gu Changge",
+          "dialogue": {
+            "speaker": "Narrator",
+            "text": "At this moment, the onlookers looked towards the youth who had been quietly sitting next to the Taixuan Holy Lord, drinking his tea without a care for anything that went on in front of him. He was… Gu Changge!",
+            "emotion": "ominous",
+            "delivery": "normal",
+            "is_narration": true,
+            "is_inner_thought": false,
+            "is_offscreen": false
+          },
+          "action_description": "The camera slowly pans right from an ornate teacup held by elegant fingers, then slowly tracks up to reveal a young man's calm, indifferent face. His violet eyes are piercing, showing no reaction to the chaos. He takes a slow sip of tea.",
+          "image_prompt": "Close-up shot of an elegant hand holding an ornate teacup. The hand has long, pale ivory fingers. The camera then pans right and tracks up to reveal a young man with long, flowing silver-white hair, cold, piercing violet eyes, and pale ivory skin. He wears luxurious dark purple and gold noble robes with intricate embroidery. His expression is calm and utterly indifferent, almost bored. Soft, cool light from the side accentuates his features. Shallow depth of field, blurring the background into dark, rich colors.",
+          "video_prompt": "Camera slowly pans right and tracks up, revealing the young man. He slowly brings the teacup to his lips and takes a small, deliberate sip. His eyes remain unblinking and still. A subtle, cold aura emanates from him. (SE: gentle clink of ceramic, soft sip)",
+          "effects": [],
+          "emotional_beat": "climax",
+          "transition_out": "fade_black"
+        }
+      ]
+    }
+  ]
+}
