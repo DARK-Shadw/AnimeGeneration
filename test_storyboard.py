@@ -228,6 +228,42 @@ async def main():
     else:
         print(f"\nAll fields present!")
 
+    # Word count check (13-word limit)
+    print(f"\n{'=' * 70}")
+    print("WORD COUNT CHECK (max 13 words per cut)")
+    print(f"{'=' * 70}")
+    violations = 0
+    for scene in scenes:
+        for cut in scene.get("cuts", scene.get("shots", [])):
+            cid = cut.get("cut_id", "?")
+            text = cut.get("dialogue", {}).get("text", "")
+            words = len(text.split())
+            status = "OK" if words <= 13 else "OVER"
+            if words > 13:
+                violations += 1
+            print(f"  {cid:<6} {words:>2} words {'<<< VIOLATION' if words > 13 else ''}")
+    if violations:
+        print(f"\n  {violations} cuts exceed 13-word limit!")
+    else:
+        print(f"\n  All cuts within 13-word limit!")
+
+    # Check for speaking mouth cues in video_prompt
+    print(f"\n{'=' * 70}")
+    print("SPEAKING ANIMATION CHECK")
+    print(f"{'=' * 70}")
+    for scene in scenes:
+        for cut in scene.get("cuts", scene.get("shots", [])):
+            cid = cut.get("cut_id", "?")
+            d = cut.get("dialogue", {})
+            is_onscreen = not d.get("is_offscreen", False) and not d.get("is_narration", False)
+            vp = cut.get("video_prompt", "").lower()
+            has_mouth_cue = any(w in vp for w in ["mouth", "jaw", "lip", "speak", "talk", "says", "word"])
+            if is_onscreen:
+                status = "HAS MOUTH CUE" if has_mouth_cue else "MISSING MOUTH CUE"
+                print(f"  {cid:<6} on-screen dialogue -> {status}")
+            else:
+                print(f"  {cid:<6} offscreen/narration -> (no mouth cue needed)")
+
 
 if __name__ == "__main__":
     asyncio.run(main())

@@ -84,20 +84,33 @@ characters_present controls which characters are VISUALLY DRAWN in the image. Th
 - RIGHT: Introducing them one by one as the narrative reveals them
 
 RULE 2 — STRUCTURE
-8-12 cuts total. Group into 2-4 scenes. Quality over quantity. Every cut must earn its place.
+15-25 cuts total. Group into 2-4 scenes. Quality over quantity. Every cut must earn its place. More cuts = more dynamic visual storytelling (different angles of the same moment).
 
-RULE 3 — NO SILENT CUTS
-Every cut must have dialogue, narration, or monologue. Use the actual text from the chapter when possible — don't paraphrase dialogue if the original is compelling.
+RULE 3 — 13-WORD DIALOGUE LIMIT (CRITICAL TECHNICAL CONSTRAINT)
+Every cut must have dialogue, narration, or monologue. Use the actual text from the chapter when possible.
+
+**HARD LIMIT: Maximum 13 words of dialogue/narration text per cut.**
+Each video clip is exactly 6 seconds. The text-to-speech system produces ~6 seconds of audio for 13 words. Exceeding this breaks audio-video sync.
+
+HOW TO SPLIT LONG SPEECHES:
+A character's 40-word speech becomes 3 cuts with DIFFERENT camera angles:
+  - Cut A (over-shoulder, 10 words): "Is this the true face of the Taixuan Holy Land?"
+  - Cut B (close-up face, 12 words): "You bully the weak to curry favor with the strong!"
+  - Cut C (medium fists clenched, 9 words): "Today, I will ask for justice!"
+Each cut shows the SAME moment from a different angle — this creates dynamic visual pacing AND keeps audio under 6 seconds. This is standard anime technique (dialogue scenes constantly switch angles).
+
+For narration: same rule. Split long passages across cuts with different compositions.
+COUNT YOUR WORDS. 13 is the absolute maximum. Aim for 8-12 words per cut for comfortable pacing.
 
 RULE 4 — EMOTIONAL ARC
 Map the chapter's emotional journey. Mark each cut with its emotional_beat. The arc should feel natural — not every chapter has a dramatic climax; some are slow burns.
 
 RULE 5 — PACING RHYTHM
-Vary cut durations deliberately:
-- Quick cuts (1.5-2.5s): reactions, impacts, tension spikes
-- Medium cuts (3-5s): dialogue exchanges, action
-- Lingering cuts (5-8s): emotional moments, reveals, establishing atmosphere
-Don't make every cut the same length.
+All cuts produce 6-second video clips. Pacing comes from CONTENT, not duration:
+- INTENSITY: quick reaction words in a close-up FEEL fast; sparse narration over a wide shot FEELS slow
+- CAMERA VARIETY: alternating close-up / wide / over-shoulder creates visual rhythm
+- EMOTIONAL CONTRAST: a quiet cut followed by an intense one creates dynamic pacing
+- CUT DENSITY: 3 rapid-fire cuts covering one tense exchange vs 1 cut for a quiet moment
 
 RULE 6 — SCENE TRANSITIONS
 - "cut" between cuts within the same scene (fast, continuous)
@@ -120,15 +133,11 @@ Describes MOTION for this cut. The video AI will animate your image:
 - What physically moves: character actions (breathing, turning, clenching fists), environmental motion (wind, flowing water, flickering flames)
 - Camera movement: direction and speed ("camera slowly tracks in", "quick pan left")
 - Atmospheric motion: particles floating, cloth/hair physics, light changes
-- Keep it grounded in what can be subtly animated — no complex fight choreography in a single 5-second clip
+- Keep it grounded in what can be subtly animated — no complex fight choreography in a single 6-second clip
+- **SPEAKING CHARACTERS**: When a character speaks ON-SCREEN (not offscreen, not narration), ALWAYS include mouth/jaw movement cues. Examples: "the young man speaks angrily, jaw moving, lips forming words forcefully" or "the woman speaks softly, mouth moving gently." This makes dialogue cuts feel alive instead of static.
 
 RULE 9 — TIMING
-Duration in seconds. Guidelines:
-- Dialogue: character_count / 15 + 0.5 seconds
-- Narration: character_count / 12 + 0.5 seconds
-- Action beats: 2-4 seconds
-- Establishing/atmosphere: 3-5 seconds
-- Dramatic reveals: 2-3 seconds (short = punchy)
+All cuts are 6.0 seconds (fixed video clip duration). Set duration_sec: 6.0 for every cut. The 13-word limit ensures dialogue fits within this window.
 
 RULE 10 — SPEAKER ACCURACY
 - dialogue.speaker must EXACTLY match a character name from the list above, or be "Narrator"
