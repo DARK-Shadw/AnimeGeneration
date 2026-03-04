@@ -247,7 +247,7 @@ async def run_scene_parse(
 
     # Post-process
     storyboard = _validate_storyboard(storyboard, char_names)
-    storyboard = _enforce_cut_limit(storyboard, max_cuts=12)
+    storyboard = _enforce_cut_limit(storyboard, max_cuts=20)
 
     total_cuts = sum(
         len(scene.get("cuts", scene.get("shots", [])))

@@ -3,7 +3,6 @@ import asyncio
 from pathlib import Path
 from app.models.character import Character
 from app.services.image_gen import generate_image
-from app.services.pollinations import VISION_MODELS
 from app.utils.prompt_builder import build_image_prompt
 
 
@@ -61,25 +60,24 @@ async def run_image_generation(
         # Build prompt
         prompt = build_image_prompt(cut, char_prompts)
 
-        # Determine provider and model based on shot characteristics.
-        # Key finding: same model for portrait + scene = consistent characters.
-        # klein-large (9B, vision) with portrait ref + locked seed = best consistency.
+        # Use klein-large for ALL shots to maintain consistent aesthetics.
+        # Same model + same seed = uniform art style across entire episode.
+        # grok-imagine only used as fallback if klein-large fails.
         provider = "pollinations"
-        pollinations_model = "grok-imagine"  # Default: cheap, no ref needed
+        pollinations_model = "klein-large"
         reference_url = None
         seed = 42  # Locked seed for style consistency
 
-        # If focal character has a portrait, use klein-large with reference
+        # Pass portrait reference for character shots
         focal = cut.get("focal_character")
         if focal and focal in char_portraits:
             reference_url = char_portraits[focal]
-            pollinations_model = "klein-large"  # Same model as portraits = same style space
-
-        # Establishing/wide shots: no character ref needed, use cheaper model
-        shot_type = cut.get("shot_type", "medium")
-        if shot_type in ("establishing", "wide", "birds_eye"):
-            pollinations_model = "grok-imagine"
-            reference_url = None
+        else:
+            # Wide/establishing: use any present character's portrait as ref
+            for c in cut.get("characters_present", []):
+                if c in char_portraits:
+                    reference_url = char_portraits[c]
+                    break
 
         try:
             await generate_image(
@@ -92,8 +90,25 @@ async def run_image_generation(
             )
             cut["image_path"] = output_path
         except Exception as e:
-            errors.append(f"{cut_id}: {e}")
-            cut["image_path"] = None
+            # Fallback: retry with grok-imagine (no reference) if klein-large failed
+            if pollinations_model == "klein-large":
+                try:
+                    await generate_image(
+                        prompt=prompt,
+                        output_path=output_path,
+                        provider=provider,
+                        seed=seed,
+                        pollinations_model="grok-imagine",
+                        reference_image_url=None,
+                    )
+                    cut["image_path"] = output_path
+                    errors.append(f"{cut_id}: klein-large failed, used grok-imagine fallback")
+                except Exception as e2:
+                    errors.append(f"{cut_id}: {e} | fallback also failed: {e2}")
+                    cut["image_path"] = None
+            else:
+                errors.append(f"{cut_id}: {e}")
+                cut["image_path"] = None
 
         completed += 1
         if on_progress:

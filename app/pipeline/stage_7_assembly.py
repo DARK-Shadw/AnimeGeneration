@@ -22,44 +22,72 @@ BGM_MOOD_MAP = {
 BGM_DIR = Path("data/bgm")
 
 
-def _generate_srt(storyboard: dict) -> str:
-    """Generate SRT subtitle file from storyboard dialogue."""
-    lines = []
-    idx = 1
-    elapsed = 0.0
+# Overlap durations for xfade transitions (seconds eaten from timeline)
+TRANSITION_OVERLAP = {
+    "cut": 0.0,
+    "fade": 1.0,
+    "fade_black": 1.0,
+    "crossfade": 0.5,
+}
 
+
+def _generate_srt(
+    storyboard: dict,
+    clip_durations: list[float],
+    transitions: list[str],
+) -> str:
+    """Generate SRT subtitle file using actual clip durations from ffprobe.
+
+    Uses measured clip durations instead of storyboard estimates, and accounts
+    for transition overlaps (xfade) that compress the timeline.
+    """
+    # Collect cuts that have valid clip_paths (same order as clip_durations)
+    cuts_with_clips = []
     for scene in storyboard.get("scenes", []):
         for cut in scene.get("cuts", scene.get("shots", [])):
-            dialogue = cut.get("dialogue")
-            duration = cut.get("duration_sec", 2.0)
+            clip_path = cut.get("clip_path")
+            if clip_path and os.path.exists(clip_path):
+                cuts_with_clips.append(cut)
 
-            if dialogue and dialogue.get("text"):
-                start = elapsed
-                end = elapsed + duration
-                lines.append(str(idx))
-                lines.append(f"{_srt_time(start)} --> {_srt_time(end)}")
+    lines = []
+    srt_idx = 1
+    elapsed = 0.0
+    prev_duration = 0.0
 
+    for i, (cut, duration) in enumerate(zip(cuts_with_clips, clip_durations)):
+        # Advance elapsed time, accounting for transition overlap
+        if i > 0:
+            overlap = TRANSITION_OVERLAP.get(transitions[i], 0.0) if i < len(transitions) else 0.0
+            elapsed += prev_duration - overlap
+
+        dialogue = cut.get("dialogue")
+        if dialogue and dialogue.get("text"):
+            start = elapsed
+            end = elapsed + duration
+            lines.append(str(srt_idx))
+            lines.append(f"{_srt_time(start)} --> {_srt_time(end)}")
+
+            prefix = ""
+            if dialogue.get("is_inner_thought"):
+                prefix = "\u266a "  # Musical note for inner thoughts
+            elif dialogue.get("is_narration"):
                 prefix = ""
-                if dialogue.get("is_inner_thought"):
-                    prefix = "\u266a "  # Musical note for inner thoughts
-                elif dialogue.get("is_narration"):
-                    prefix = ""
-                elif dialogue.get("speaker") and dialogue["speaker"] != "Narrator":
-                    prefix = f"{dialogue['speaker']}: "
+            elif dialogue.get("speaker") and dialogue["speaker"] != "Narrator":
+                prefix = f"{dialogue['speaker']}: "
 
-                text = dialogue["text"]
-                # Wrap long lines
-                if len(text) > 60:
-                    mid = len(text) // 2
-                    space_pos = text.rfind(" ", 0, mid + 10)
-                    if space_pos > mid - 15:
-                        text = text[:space_pos] + "\n" + text[space_pos + 1:]
+            text = dialogue["text"]
+            # Wrap long lines
+            if len(text) > 60:
+                mid = len(text) // 2
+                space_pos = text.rfind(" ", 0, mid + 10)
+                if space_pos > mid - 15:
+                    text = text[:space_pos] + "\n" + text[space_pos + 1:]
 
-                lines.append(f"{prefix}{text}")
-                lines.append("")
-                idx += 1
+            lines.append(f"{prefix}{text}")
+            lines.append("")
+            srt_idx += 1
 
-            elapsed += duration
+        prev_duration = duration
 
     return "\n".join(lines)
 
@@ -141,8 +169,15 @@ async def run_assembly(
     # Build scene-aware transitions
     transitions = _build_transition_list(storyboard)
 
-    # Generate subtitles
-    srt_content = _generate_srt(storyboard)
+    # Measure actual clip durations via ffprobe (ground truth)
+    clip_durations = []
+    for path in clip_paths:
+        dur = await get_duration(path)
+        clip_durations.append(dur if dur > 0 else 2.0)
+    logger.info("Clip durations (ffprobe): %s", [round(d, 2) for d in clip_durations])
+
+    # Generate subtitles using actual durations + transition overlaps
+    srt_content = _generate_srt(storyboard, clip_durations, transitions)
     srt_path = str(episode_dir / f"episode_{episode_number}.srt")
     with open(srt_path, "w", encoding="utf-8") as f:
         f.write(srt_content)

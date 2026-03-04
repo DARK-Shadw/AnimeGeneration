@@ -41,6 +41,30 @@ async def get_duration(file_path: str) -> float:
         return 0.0
 
 
+async def rescale_to_landscape(
+    input_path: str,
+    output_path: str,
+    width: int = 1024,
+    height: int = 768,
+) -> str:
+    """Pillarbox video to target landscape dimensions.
+
+    Scales video to fit within width x height while preserving aspect ratio,
+    then pads with black bars to reach exact target dimensions.
+    """
+    Path(output_path).parent.mkdir(parents=True, exist_ok=True)
+    cmd = [
+        "-y", "-i", input_path,
+        "-vf", f"scale={width}:{height}:force_original_aspect_ratio=decrease,pad={width}:{height}:(ow-iw)/2:(oh-ih)/2:black",
+        "-c:v", "libx264", "-preset", "fast", "-crf", "23",
+        "-c:a", "copy",
+        output_path,
+    ]
+    await run_ffmpeg(cmd)
+    logger.info("Rescaled %s to %dx%d -> %s", input_path, width, height, output_path)
+    return output_path
+
+
 async def mux_audio(
     video_path: str,
     audio_path: str | None,
@@ -102,6 +126,8 @@ async def mux_audio(
                 "-y",
                 "-i", video_path,
                 "-i", audio_path,
+                "-map", "0:v:0",  # video from input 0
+                "-map", "1:a:0",  # audio from input 1 (our voice, NOT video's built-in audio)
                 "-c:v", "copy",
                 "-c:a", "aac", "-b:a", "128k",
                 "-shortest",
@@ -437,9 +463,9 @@ async def add_subtitles(
     escaped_path = escaped_path.replace(":", "\\:")
 
     sub_style = (
-        "FontName=Segoe UI Semibold,FontSize=24,PrimaryColour=&Hffffff,"
+        "FontName=Segoe UI Semibold,FontSize=16,PrimaryColour=&Hffffff,"
         "OutlineColour=&H000000,BackColour=&H80000000,"
-        "Outline=2,Shadow=2,MarginV=40,"
+        "Outline=2,Shadow=1,MarginV=25,"
         "Alignment=2"
     )
     await run_ffmpeg([

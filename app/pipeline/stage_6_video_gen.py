@@ -13,7 +13,7 @@ from pathlib import Path
 
 from app.services.pollinations import generate_video, upload_media
 from app.pipeline.stage_6_animation import run_animation as run_ken_burns_fallback
-from app.services.ffmpeg import get_duration, mux_audio
+from app.services.ffmpeg import get_duration, mux_audio, rescale_to_landscape
 
 logger = logging.getLogger(__name__)
 
@@ -50,11 +50,15 @@ CAMERA_MOTION_MAP = {
 }
 
 
+ANIME_VIDEO_PREFIX = "anime cel-shading style, 2D manhwa animation, "
+
+
 def _build_video_prompt(cut: dict) -> str:
     """Build a video generation prompt from cut data.
 
     Combines the explicit video_prompt (from e-konte storyboard) with
     camera movement description and action description.
+    Prepends anime style cue to keep grok-video from going realistic.
     """
     parts = []
 
@@ -78,7 +82,7 @@ def _build_video_prompt(cut: dict) -> str:
     if not parts:
         parts.append("subtle idle animation, slight breathing motion, atmospheric particles floating")
 
-    return ", ".join(parts)
+    return ANIME_VIDEO_PREFIX + ", ".join(parts)
 
 
 async def _generate_video_clip(
@@ -125,20 +129,25 @@ async def _generate_video_clip(
                 image_url=image_url,
             )
 
-            # Step 2: Mux TTS audio into the video (or add silent track)
+            # Step 2: Rescale to landscape (grok-video outputs portrait)
+            scaled_path = str(clips_dir / f"{cut_id}_scaled.mp4")
+            await rescale_to_landscape(silent_path, scaled_path, 1024, 768)
+
+            # Step 3: Mux TTS audio into the video (or add silent track)
             tts_path = cut.get("tts_path")
             await mux_audio(
-                video_path=silent_path,
+                video_path=scaled_path,
                 audio_path=tts_path,
                 output_path=output_path,
                 duration_sec=target_duration,
             )
 
-            # Clean up temp silent video
-            try:
-                os.unlink(silent_path)
-            except OSError:
-                pass
+            # Clean up temp files
+            for tmp in [silent_path, scaled_path]:
+                try:
+                    os.unlink(tmp)
+                except OSError:
+                    pass
 
             cut["clip_path"] = output_path
             logger.info(
@@ -152,7 +161,9 @@ async def _generate_video_clip(
             logger.error("Video generation failed for %s: %s", cut_id, e)
             cut["_video_error"] = str(e)
             # Clean up partial files
-            for p in [str(clips_dir / f"{cut_id}_silent.mp4"), output_path]:
+            for p in [str(clips_dir / f"{cut_id}_silent.mp4"),
+                       str(clips_dir / f"{cut_id}_scaled.mp4"),
+                       output_path]:
                 try:
                     os.unlink(p)
                 except OSError:

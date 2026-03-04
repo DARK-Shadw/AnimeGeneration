@@ -18,6 +18,8 @@ class Character(Base):
     portrait_url = Column(String(500), nullable=True)  # Pollinations media URL for portrait reference
     reference_seed = Column(Integer, nullable=True)  # seed pinning for consistency
     voice_config_json = Column(JSON, nullable=True)  # {voice_name, rate, pitch, style}
+    voice_reference_path = Column(String(500), nullable=True)  # path to .safetensors voice state (Pocket TTS)
+    voice_source_json = Column(JSON, nullable=True)  # {"source": "animevox", "character": "...", "anime": "..."}
     wiki_data_json = Column(JSON, nullable=True)  # cached fandom wiki data
     created_at = Column(DateTime, server_default=func.now())
     updated_at = Column(DateTime, server_default=func.now(), onupdate=func.now())

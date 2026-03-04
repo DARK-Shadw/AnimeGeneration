@@ -4,9 +4,10 @@ Stages:
 1. Ingest — load chapters from DB
 2. Characters — extract + enrich characters
 2b. Portraits — generate reference portraits (Pollinations)
+2c. Voice Enroll — match characters to AnimeVox voices (Pocket TTS)
 3. Scene Parse — Gemini → e-konte storyboard JSON
 4. Image Gen — generate images for all cuts (Pollinations + fallback)
-5. TTS — generate voice clips (Edge TTS)
+5. TTS — generate voice clips (Pocket TTS for main chars, Edge TTS for narration/minor)
 6. Video Gen — AI video clips (Pollinations grok-video) with Ken Burns fallback
 7. Assembly — concat clips, scene transitions, subtitles, BGM
 8. Critic — QA review
@@ -27,6 +28,7 @@ from app.models.critic_result import CriticResult
 from app.pipeline.stage_1_ingest import run_ingest
 from app.pipeline.stage_2_characters import run_character_extraction
 from app.pipeline.stage_2b_portraits import run_portrait_generation
+from app.pipeline.stage_2c_voice_enroll import run_voice_enrollment
 from app.pipeline.stage_3_scene_parse import run_scene_parse
 from app.pipeline.stage_4_image_gen import run_image_generation
 from app.pipeline.stage_5_tts import run_tts_generation
@@ -41,10 +43,11 @@ STAGES = [
     ("ingest", 3),
     ("characters", 7),
     ("portraits", 8),
+    ("voice_enroll", 4),
     ("scene_parse", 8),
-    ("image_gen", 30),
+    ("image_gen", 28),
     ("tts", 12),
-    ("video_gen", 25),
+    ("video_gen", 23),
     ("assembly", 12),
     ("critic", 5),
 ]
@@ -207,9 +210,36 @@ async def run_pipeline(job_id: int, resume: bool = False):
             cumulative += (STAGES[2][1] / total_weight) * 100
             logger.info("[Job %s] Stage 2b skipped (no Pollinations API key)", job_id)
 
+        # ─── Stage 2c: Voice Enrollment ───
+        logger.info("[Job %s] Stage 2c: Voice Enrollment", job_id)
+        stage_weight = (STAGES[3][1] / total_weight) * 100
+        on_progress = _make_progress_callback(job_id, "voice_enroll", cumulative, stage_weight)
+
+        # Skip if all prominent characters already have voice references
+        needs_enrollment = any(
+            c.role in ("protagonist", "antagonist", "supporting") and not c.voice_reference_path
+            for c in characters
+        )
+
+        if needs_enrollment or not resume:
+            async with async_session() as db:
+                char_result = await db.execute(
+                    select(Character).where(Character.project_id == project_id)
+                )
+                characters = list(char_result.scalars().all())
+                characters = await run_voice_enrollment(
+                    project_id, characters, project_dir, db, on_progress
+                )
+        else:
+            await on_progress("All voices already enrolled", 100)
+
+        cumulative += stage_weight
+        voice_count = sum(1 for c in characters if c.voice_reference_path)
+        logger.info("[Job %s] Stage 2c complete: %d voice enrollments", job_id, voice_count)
+
         # ─── Stage 3: Scene Parse ───
         logger.info("[Job %s] Stage 3: Scene Parse", job_id)
-        stage_weight = (STAGES[3][1] / total_weight) * 100
+        stage_weight = (STAGES[4][1] / total_weight) * 100
         on_progress = _make_progress_callback(job_id, "scene_parse", cumulative, stage_weight)
 
         storyboard_path = Path(project_dir) / "storyboard.json"
@@ -235,8 +265,8 @@ async def run_pipeline(job_id: int, resume: bool = False):
 
         # ─── Stage 4 + 5: Image Gen + TTS (parallel) ───
         logger.info("[Job %s] Stage 4+5: Image Gen + TTS (parallel)", job_id)
-        img_weight = (STAGES[4][1] / total_weight) * 100
-        tts_weight = (STAGES[5][1] / total_weight) * 100
+        img_weight = (STAGES[5][1] / total_weight) * 100
+        tts_weight = (STAGES[6][1] / total_weight) * 100
         img_progress = _make_progress_callback(job_id, "image_gen", cumulative, img_weight)
         tts_progress = _make_progress_callback(job_id, "tts", cumulative + img_weight, tts_weight)
 
@@ -277,7 +307,7 @@ async def run_pipeline(job_id: int, resume: bool = False):
             if cut.get("image_path")
         )
         logger.info("[Job %s] Pre-video: %d cuts have image_path", job_id, img_count)
-        stage_weight = (STAGES[6][1] / total_weight) * 100
+        stage_weight = (STAGES[7][1] / total_weight) * 100
         on_progress = _make_progress_callback(job_id, "video_gen", cumulative, stage_weight)
 
         if use_pollinations:
@@ -292,7 +322,7 @@ async def run_pipeline(job_id: int, resume: bool = False):
 
         # ─── Stage 7: Assembly ───
         logger.info("[Job %s] Stage 7: Assembly", job_id)
-        stage_weight = (STAGES[7][1] / total_weight) * 100
+        stage_weight = (STAGES[8][1] / total_weight) * 100
         on_progress = _make_progress_callback(job_id, "assembly", cumulative, stage_weight)
 
         # Determine episode number
@@ -309,7 +339,7 @@ async def run_pipeline(job_id: int, resume: bool = False):
 
         # ─── Stage 8: Critic ───
         logger.info("[Job %s] Stage 8: Critic", job_id)
-        stage_weight = (STAGES[8][1] / total_weight) * 100
+        stage_weight = (STAGES[9][1] / total_weight) * 100
         on_progress = _make_progress_callback(job_id, "critic", cumulative, stage_weight)
         critic_result = await run_critic(storyboard, project_dir, on_progress)
 

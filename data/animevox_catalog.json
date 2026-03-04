@@ -1,0 +1,325 @@
+[
+  {
+    "id": "asuna_yuuki",
+    "display_name": "Asuna Yuuki",
+    "source_anime": "Sword Art Online",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "gentle",
+      "determined",
+      "warm"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 629,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\asuna_yuuki\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\asuna_yuuki\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "emilia",
+    "display_name": "Emilia",
+    "source_anime": "Re:Zero - Starting Life in Another World",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "gentle",
+      "kind",
+      "earnest"
+    ],
+    "pitch_range": "mid-high",
+    "clip_count": 832,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\emilia\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\emilia\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "fern",
+    "display_name": "Fern",
+    "source_anime": "Frieren: Beyond Journey's End",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "serious",
+      "diligent",
+      "quiet"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 645,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\fern\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\fern\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "frieren",
+    "display_name": "Frieren",
+    "source_anime": "Frieren: Beyond Journey's End",
+    "gender": "female",
+    "age_category": "adult",
+    "vocal_traits": [
+      "calm",
+      "ethereal",
+      "soft"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 1299,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\frieren\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\frieren\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "homura_akemi",
+    "display_name": "Homura Akemi",
+    "source_anime": "Puella Magi Madoka Magica",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "cold",
+      "mysterious",
+      "intense"
+    ],
+    "pitch_range": "mid-low",
+    "clip_count": 310,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\homura_akemi\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\homura_akemi\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "kurisu_makise",
+    "display_name": "Kurisu Makise",
+    "source_anime": "Steins;Gate",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "sharp",
+      "intellectual",
+      "tsundere"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 795,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\kurisu_makise\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\kurisu_makise\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "lucy",
+    "display_name": "Lucy",
+    "source_anime": "Cyberpunk: Edgerunners",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "cool",
+      "reserved",
+      "melancholic"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 237,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\lucy\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\lucy\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "madoka_kaname",
+    "display_name": "Madoka Kaname",
+    "source_anime": "Puella Magi Madoka Magica",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "gentle",
+      "innocent",
+      "soft"
+    ],
+    "pitch_range": "high",
+    "clip_count": 431,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\madoka_kaname\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\madoka_kaname\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "mai_sakurajima",
+    "display_name": "Mai Sakurajima",
+    "source_anime": "Rascal Does Not Dream of Bunny Girl Senpai",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "calm",
+      "cool",
+      "witty"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 542,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\mai_sakurajima\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\mai_sakurajima\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "makima",
+    "display_name": "Makima",
+    "source_anime": "Chainsaw Man",
+    "gender": "female",
+    "age_category": "adult",
+    "vocal_traits": [
+      "cold",
+      "calm",
+      "manipulative"
+    ],
+    "pitch_range": "mid-low",
+    "clip_count": 286,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\makima\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\makima\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "marin_kitagawa",
+    "display_name": "Marin Kitagawa",
+    "source_anime": "My Dress-Up Darling",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "cheerful",
+      "bubbly",
+      "energetic"
+    ],
+    "pitch_range": "mid-high",
+    "clip_count": 1060,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\marin_kitagawa\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\marin_kitagawa\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "megumin",
+    "display_name": "Megumin",
+    "source_anime": "KonoSuba: An Explosion on This Wonderful World!",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "dramatic",
+      "energetic",
+      "theatrical"
+    ],
+    "pitch_range": "mid-high",
+    "clip_count": 669,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\megumin\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\megumin\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "mikasa_ackerman",
+    "display_name": "Mikasa Ackerman",
+    "source_anime": "Attack on Titan",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "calm",
+      "determined",
+      "quiet"
+    ],
+    "pitch_range": "mid-low",
+    "clip_count": 288,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\mikasa_ackerman\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\mikasa_ackerman\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "momo_ayase",
+    "display_name": "Momo Ayase",
+    "source_anime": "Dandadan",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "brash",
+      "energetic",
+      "bold"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 648,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\momo_ayase\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\momo_ayase\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "power",
+    "display_name": "Power",
+    "source_anime": "Chainsaw Man",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "loud",
+      "brash",
+      "chaotic"
+    ],
+    "pitch_range": "mid-high",
+    "clip_count": 195,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\power\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\power\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "rem",
+    "display_name": "Rem",
+    "source_anime": "Re:Zero - Starting Life in Another World",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "devoted",
+      "gentle",
+      "intense"
+    ],
+    "pitch_range": "mid-high",
+    "clip_count": 407,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\rem\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\rem\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "rin_tohsaka",
+    "display_name": "Rin Tohsaka",
+    "source_anime": "Fate/Stay Night: Unlimited Blade Works",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "assertive",
+      "confident",
+      "sharp"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 1178,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\rin_tohsaka\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\rin_tohsaka\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "saber",
+    "display_name": "Saber",
+    "source_anime": "Fate/Stay Night: Unlimited Blade Works",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "noble",
+      "commanding",
+      "determined"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 327,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\saber\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\saber\\voice_state.safetensors",
+    "preset_voice": null
+  },
+  {
+    "id": "shiro",
+    "display_name": "Shiro",
+    "source_anime": "No Game No Life",
+    "gender": "female",
+    "age_category": "child",
+    "vocal_traits": [
+      "calm",
+      "monotone",
+      "intellectual"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 242,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\animevox_voices\\shiro\\reference.wav",
+    "voice_state_path": "data\\animevox_voices\\shiro\\voice_state.safetensors",
+    "preset_voice": null
+  }
+]

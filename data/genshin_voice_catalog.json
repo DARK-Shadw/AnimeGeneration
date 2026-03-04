@@ -1,0 +1,1583 @@
+[
+  {
+    "id": "genshin_zhongli",
+    "display_name": "Zhongli",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "adult",
+    "vocal_traits": [
+      "deep",
+      "authoritative",
+      "calm",
+      "wise"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\zhongli\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\zhongli\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Elder Mentor",
+    "reference_transcript": "Nevertheless, I would urge caution. Focus on the task at hand, not what transpired in the past. And do not forget the rest of that saying: \"Follow your heart, and do what you can.\"",
+    "reference_duration": 2.3106666666666666
+  },
+  {
+    "id": "genshin_neuvillette",
+    "display_name": "Neuvillette",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "adult",
+    "vocal_traits": [
+      "formal",
+      "dignified",
+      "deep",
+      "reserved"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\neuvillette\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\neuvillette\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Noble Authority"
+  },
+  {
+    "id": "genshin_alhaitham",
+    "display_name": "Alhaitham",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "cold",
+      "calculating",
+      "intellectual"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\alhaitham\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\alhaitham\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Cold Intellectual"
+  },
+  {
+    "id": "genshin_diluc",
+    "display_name": "Diluc",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "serious",
+      "cold",
+      "intense",
+      "brooding"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\diluc\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\diluc\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Dark Noble"
+  },
+  {
+    "id": "genshin_kaeya",
+    "display_name": "Kaeya",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "smooth",
+      "cunning",
+      "playful",
+      "confident"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\kaeya\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\kaeya\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Charming Schemer",
+    "reference_transcript": "We were just traveling partners. I never thought I'd have you to thank for getting me to this point. Seems I really should respond in kind. Let us carry on, partner. The road ahead is still long.",
+    "reference_duration": 13.050666666666666
+  },
+  {
+    "id": "genshin_wriothesley",
+    "display_name": "Wriothesley",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "gruff",
+      "tough",
+      "commanding",
+      "warm"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\wriothesley\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\wriothesley\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Tough Leader",
+    "reference_transcript": "I've managed to get myself to a pretty comfortable place in life, but there's still some things I want that are outside my reach, like a peaceful and happy childhood, or the ability to trust other people. Maybe some people would see those feelings as shameful or contradictory, but I don't see a problem with sharing them. After all, why should anybody be afraid to admit what they want?",
+    "reference_duration": 21.433333333333334
+  },
+  {
+    "id": "genshin_xiao",
+    "display_name": "Xiao",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "teen",
+    "vocal_traits": [
+      "intense",
+      "brooding",
+      "cold",
+      "reserved"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\xiao\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\xiao\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Brooding Warrior"
+  },
+  {
+    "id": "genshin_cyno",
+    "display_name": "Cyno",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "serious",
+      "deadpan",
+      "determined"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\cyno\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\cyno\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Stoic Fighter",
+    "reference_transcript": "He knew that the Temple's future would depend not just on the guidance of Hermanubis, but the support of the Akademiya too. So he made it his responsibility to ensure his successor would be free from the burdens of the past.",
+    "reference_duration": 13.129333333333333
+  },
+  {
+    "id": "genshin_kaedehara_kazuha",
+    "display_name": "Kaedehara Kazuha",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "calm",
+      "poetic",
+      "gentle",
+      "serene"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\kaedehara_kazuha\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\kaedehara_kazuha\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Wandering Poet"
+  },
+  {
+    "id": "genshin_arataki_itto",
+    "display_name": "Arataki Itto",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "loud",
+      "brash",
+      "energetic",
+      "boisterous"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\arataki_itto\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\arataki_itto\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Hot-Blooded Brawler",
+    "reference_transcript": "You guys have seen Onikabuto out in the wild, right? Even though they might look menacing on the outside, they're big softies on the inside. Most of the time they just sit there doing nothing.",
+    "reference_duration": 8.997333333333334
+  },
+  {
+    "id": "genshin_venti",
+    "display_name": "Venti",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "teen",
+    "vocal_traits": [
+      "light",
+      "cheerful",
+      "playful",
+      "carefree"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\venti\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\venti\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Cheerful Trickster",
+    "reference_transcript": "Hmm... Though I've long since viewed this scenery a great many times, there is something different about seeing it again with you. Surely you're not still concealing some other wondrous abilities? Hmm, even if you were, it would simply further prove that my intuition is correct.",
+    "reference_duration": 18.930666666666667
+  },
+  {
+    "id": "genshin_thoma",
+    "display_name": "Thoma",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "warm",
+      "loyal",
+      "friendly",
+      "caring"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\thoma\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\thoma\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Loyal Retainer",
+    "reference_transcript": "Many of the Shuumatsuban's ninjas have paid the ultimate price in the course of carrying out top-secret missions. The Shuumatsuban never discloses their identities, and doesn't publicly commemorate them.",
+    "reference_duration": 11.848
+  },
+  {
+    "id": "genshin_bennett",
+    "display_name": "Bennett",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "teen",
+    "vocal_traits": [
+      "energetic",
+      "optimistic",
+      "earnest"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\bennett\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\bennett\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Plucky Hero",
+    "reference_transcript": "That's right! An adventure map drawn personally by Herman, the great adventurer. It shows loads of recommended places for adventuring, and with his comments, too!",
+    "reference_duration": 9.686666666666667
+  },
+  {
+    "id": "genshin_dainsleif",
+    "display_name": "Dainsleif",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "adult",
+    "vocal_traits": [
+      "cold",
+      "mysterious",
+      "deep",
+      "melancholic"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\dainsleif\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\dainsleif\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Mysterious Narrator",
+    "reference_transcript": "The crisis Mondstadt faced was resolved by an alliance between yourself and that... Anemo Archon who calls himself Venti. Who, in your view, was the key to ending that crisis?",
+    "reference_duration": 12.942666666666666
+  },
+  {
+    "id": "genshin_childe",
+    "display_name": "Childe",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "confident",
+      "menacing",
+      "charming",
+      "aggressive"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\childe\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\childe\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Villain Charmer",
+    "reference_transcript": "Hahaha... \"The cold will kill the pinkie that once betrayed your friend, the frost will freeze your tongue off so you never lie again.\"",
+    "reference_duration": 8.046666666666667
+  },
+  {
+    "id": "genshin_lyney",
+    "display_name": "Lyney",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "teen",
+    "vocal_traits": [
+      "theatrical",
+      "charming",
+      "dramatic",
+      "witty"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\lyney\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\lyney\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Showman",
+    "reference_transcript": "I... just... Thank you. I was really hoping to keep you out of it, but even if I could think of some other reason to turn you away, I'm not sure I could convince you. I know things could turn dangerous, so I promise you this — from now on, I'll protect you like my life depends on it.",
+    "reference_duration": 26.436
+  },
+  {
+    "id": "genshin_tighnari",
+    "display_name": "Tighnari",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "sharp",
+      "sarcastic",
+      "knowledgeable"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\tighnari\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\tighnari\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Sharp Scholar",
+    "reference_transcript": "I've heard about the Aranara for some time now, but I haven't personally seen any. Sometimes, I hear rustling sounds from the forest's depths, but they disappear when I go closer. That's a good thing, though. At least they know how to protect themselves, unlike those stupid adventurers whose first thought when they run into an Avidya Leopard is \"Ooh, maybe I'll form an inter-species friendship today.\"",
+    "reference_duration": 23.350666666666665
+  },
+  {
+    "id": "genshin_kaveh",
+    "display_name": "Kaveh",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "emotional",
+      "dramatic",
+      "passionate"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\kaveh\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\kaveh\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Passionate Artist",
+    "reference_transcript": "We've gone through many proposals, and this draft is already the cheapest one. Cutting costs by substituting building materials will not only detract from the overall effect of the building, it also won't save you much Mora in the grand scheme of things.",
+    "reference_duration": 13.832
+  },
+  {
+    "id": "genshin_gorou",
+    "display_name": "Gorou",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "teen",
+    "vocal_traits": [
+      "earnest",
+      "loyal",
+      "energetic",
+      "brave"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\gorou\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\gorou\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Loyal Soldier"
+  },
+  {
+    "id": "genshin_shikanoin_heizou",
+    "display_name": "Shikanoin Heizou",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "teen",
+    "vocal_traits": [
+      "sharp",
+      "witty",
+      "confident",
+      "curious"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\shikanoin_heizou\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\shikanoin_heizou\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Clever Detective",
+    "reference_transcript": "The Arataki Gang is a free and diverse organization that accepts anyone, regardless of their background. Pretty amazing if you ask me. They're lucky to have Shinobu to help keep them all in line. Hmm? How do I know all this? Haha, I mean... as deductions go, this one was pretty elementary.",
+    "reference_duration": 21.088
+  },
+  {
+    "id": "genshin_chongyun",
+    "display_name": "Chongyun",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "teen",
+    "vocal_traits": [
+      "calm",
+      "serious",
+      "reserved",
+      "earnest"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\chongyun\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\chongyun\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Quiet Exorcist"
+  },
+  {
+    "id": "genshin_kamisato_ayato",
+    "display_name": "Kamisato Ayato",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "elegant",
+      "calm",
+      "commanding",
+      "refined"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\kamisato_ayato\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\kamisato_ayato\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Refined Noble",
+    "reference_transcript": "I have to stifle a smile every time I remember the look on my retainers' faces when I informed them of my plans today... Panic-stricken, but unable to muster the courage to say anything in opposition, hehe. Yes, this was a fine idea.",
+    "reference_duration": 16.133333333333333
+  },
+  {
+    "id": "genshin_baizhu",
+    "display_name": "Baizhu",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "adult",
+    "vocal_traits": [
+      "calm",
+      "gentle",
+      "wise",
+      "mysterious"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\baizhu\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\baizhu\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Gentle Healer",
+    "reference_transcript": "<color=#37FFFF>Baizhu:</color> If possible, I sincerely wish that Director Hu would be more sensible about her business practices.\\n<color=#37FFFF>Changsheng:</color> Oh, so you haven't forgotten about the time when she was disseminating flyers right outside of Bubu Pharmacy.\\n<color=#37FFFF>Baizhu:</color> *sigh* I just wish that she wouldn't be so concerned about Qiqi whenever she has nothing better to do.\\n<color=#37FFFF>Changsheng:</color> Sounds like you have something against her...\\n<color=#37FFFF>Baizhu:</color> It's not that I take issue with Director Hu... It's just that every time she kidnaps Qiqi, I have to go all the way to the Ministry of Civil Affairs to get someone to sort it all out. It's... quite exhausting.",
+    "reference_duration": 42.38933333333333
+  },
+  {
+    "id": "genshin_kinich",
+    "display_name": "Kinich",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "reserved",
+      "determined",
+      "serious"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\kinich\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\kinich\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Silent Warrior",
+    "reference_transcript": "I've seen how she handles her work. Our methods of conflict-resolution are quite different. I tend to get one party to shut up, but she silences both. By the time they wake up in their sick beds, they have nothing further to say, because they've forgotten whatever it was they were fighting about.",
+    "reference_duration": 17.616
+  },
+  {
+    "id": "genshin_albedo",
+    "display_name": "Albedo",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "calm",
+      "intellectual",
+      "soft",
+      "curious"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\albedo\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\albedo\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Quiet Genius",
+    "reference_transcript": "Those born of earth are bound by its imperfections, but those born of chalk are free of impurities... You and I are alike, both composed of a substance that has yet to be fully defined...",
+    "reference_duration": 13.446666666666667
+  },
+  {
+    "id": "genshin_xingqiu",
+    "display_name": "Xingqiu",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "teen",
+    "vocal_traits": [
+      "elegant",
+      "witty",
+      "literary",
+      "playful"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\xingqiu\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\xingqiu\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Literary Youth",
+    "reference_transcript": "In her capacity as the Tianquan, I am obliged to respect her. Otherwise, it could create issues for my father and brother. On a personal level? Let me think... I think I will go with \"no comment.\" I shan't speak ill of others.",
+    "reference_duration": 15.556
+  },
+  {
+    "id": "genshin_ororon",
+    "display_name": "Ororon",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "calm",
+      "reserved",
+      "melancholic"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\ororon\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\ororon\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Melancholic Loner",
+    "reference_transcript": "Onions are super powerful. One of my friends happened to be cutting onions when I came over to his house. He began to cry, and the Saurians also began to cry, and eventually, nearly every living creature in the room was crying.",
+    "reference_duration": 13.896
+  },
+  {
+    "id": "genshin_sethos",
+    "display_name": "Sethos",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "earnest",
+      "determined",
+      "warm"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\sethos\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\sethos\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Devoted Scholar",
+    "reference_transcript": "You have to be fully prepared before you venture out on a trip, especially when you're going somewhere you haven't been before. The first time I spent the night in the rainforest, I didn't realize that I should've brought a waterproof groundsheet... That was a miserable night.",
+    "reference_duration": 16.632
+  },
+  {
+    "id": "genshin_freminet",
+    "display_name": "Freminet",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "teen",
+    "vocal_traits": [
+      "shy",
+      "quiet",
+      "gentle",
+      "nervous"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\freminet\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\freminet\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Shy Youth",
+    "reference_transcript": "I'm afraid I can't claim that as my strong suit... I prefer more stable methods, like placing bait in the water and waiting for the fish to come within reach... That's the kind of method I would count on.",
+    "reference_duration": 15.597333333333333
+  },
+  {
+    "id": "genshin_wanderer",
+    "display_name": "Wanderer",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "teen",
+    "vocal_traits": [
+      "cold",
+      "sharp",
+      "sarcastic",
+      "bitter"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\wanderer\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\wanderer\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Bitter Rogue",
+    "reference_transcript": "You and I have crossed paths in the past, but our journeys will eventually diverge. Who knows what will happen next? Let's just wait and see.",
+    "reference_duration": 10.326666666666666
+  },
+  {
+    "id": "genshin_gaming",
+    "display_name": "Gaming",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "teen",
+    "vocal_traits": [
+      "energetic",
+      "cheerful",
+      "brave"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\gaming\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\gaming\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Spirited Fighter",
+    "reference_transcript": "It's basic respect to keep your promises to other people. But you know that, obviously — you always say what you mean and mean what you say. Your word is your bond.",
+    "reference_duration": 8.234666666666667
+  },
+  {
+    "id": "genshin_mika",
+    "display_name": "Mika",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "teen",
+    "vocal_traits": [
+      "shy",
+      "gentle",
+      "earnest",
+      "nervous"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\mika\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\mika\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Timid Scout",
+    "reference_transcript": "Before joining the Knights, I had to take a number of exams. Captain Kaeya was the main person in charge of all the testing. He was really supportive, and gave me all kinds of tips, but sometimes, I would struggle to understand what he was saying... I would get worried that I was not keeping up with his pace, and that I was letting him down...",
+    "reference_duration": 22.76
+  },
+  {
+    "id": "genshin_razor",
+    "display_name": "Razor",
+    "source_anime": "Genshin Impact",
+    "gender": "male",
+    "age_category": "teen",
+    "vocal_traits": [
+      "wild",
+      "simple",
+      "fierce",
+      "loyal"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\razor\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\razor\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Wild Child",
+    "reference_transcript": "...Wolves catch five or six every hunt... *sigh* Tonight, they go hungry...",
+    "reference_duration": 5.392
+  },
+  {
+    "id": "genshin_paimon",
+    "display_name": "Paimon",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "child",
+    "vocal_traits": [
+      "high-pitched",
+      "energetic",
+      "cute",
+      "loud"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\paimon\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\paimon\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Squeaky Mascot"
+  },
+  {
+    "id": "genshin_nahida",
+    "display_name": "Nahida",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "child",
+    "vocal_traits": [
+      "wise",
+      "gentle",
+      "calm",
+      "ethereal"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\nahida\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\nahida\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Divine Child",
+    "reference_transcript": "I'm led to believe that long, long ago, the Seven Archons used to stay in regular contact with each other. I'm a bit of a special case though, so I don't have any memory of that time... Now that things have settled down in Sumeru, I think it's about time I made contact with them again. You're on familiar terms with some of them, right? Would you mind introducing me?",
+    "reference_duration": 24.644
+  },
+  {
+    "id": "genshin_navia",
+    "display_name": "Navia",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "confident",
+      "warm",
+      "commanding",
+      "caring"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\navia\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\navia\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Noble Leader",
+    "reference_transcript": "Nice to meet you! I am Navia, the esteemed president, leader, commander-in-chief, executive director, and Boss of Spina di Rosula. You strike me as somebody special — a person of character. Something tells me that this is the beginning of a long partnership between us... perhaps even as long as all the titles in front of my name.",
+    "reference_duration": 24.689333333333334
+  },
+  {
+    "id": "genshin_citlali",
+    "display_name": "Citlali",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "cold",
+      "reserved",
+      "mysterious"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\citlali\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\citlali\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Cold Mystic",
+    "reference_transcript": "I—I treat you just like everyone else, I swear! Fine, the people in my tribe only know me through rumors that have been around for generations. But, you see the real me. My confident and uninhibited persona is just an act, because that's what people expect out of me... But, the awkwardness, the anxiety, the uncertainty — that's who I really am. I won't lie to you, but don't expect me to pour my heart out more than once.",
+    "reference_duration": 36.312
+  },
+  {
+    "id": "genshin_mavuika",
+    "display_name": "Mavuika",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "adult",
+    "vocal_traits": [
+      "commanding",
+      "warm",
+      "heroic",
+      "strong"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\mavuika\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\mavuika\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Warrior Queen"
+  },
+  {
+    "id": "genshin_yae_miko",
+    "display_name": "Yae Miko",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "adult",
+    "vocal_traits": [
+      "sly",
+      "witty",
+      "teasing",
+      "elegant"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\yae_miko\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\yae_miko\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Fox Trickster"
+  },
+  {
+    "id": "genshin_dehya",
+    "display_name": "Dehya",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "fierce",
+      "warm",
+      "brave",
+      "bold"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\dehya\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\dehya\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Fierce Protector",
+    "reference_transcript": "Now that the whole saga with the Akademiya's over, I guess she can finally dance as much as she wants. She offered me some of her face powder last time I saw her, but I didn't have the time to go fetch it. So I told her to give it to Candace instead. Hmm... I wonder how she's liking it? I need to go check sometime...",
+    "reference_duration": 18.356
+  },
+  {
+    "id": "genshin_mualani",
+    "display_name": "Mualani",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "cheerful",
+      "energetic",
+      "carefree",
+      "warm"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\mualani\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\mualani\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Carefree Surfer",
+    "reference_transcript": "*yawn* Knew I should've slept in... Shoot, why does it look like there's a bunch of Mora-shaped dots floating in front of me... Guess this means I need a nap this afternoon.",
+    "reference_duration": 12.773333333333333
+  },
+  {
+    "id": "genshin_furina",
+    "display_name": "Furina",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "dramatic",
+      "theatrical",
+      "emotional"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\furina\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\furina\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Drama Queen",
+    "reference_transcript": "There must be a way you could liven things up a little here. Hmm... Ah, yes — how about hosting a ball here? I'm sure Fontaine's social elite would jump at the chance to fraternize with you. They'd flock here in droves, and everyone would be singing and dancing to their hearts' content.",
+    "reference_duration": 24.889333333333333
+  },
+  {
+    "id": "genshin_ningguang",
+    "display_name": "Ningguang",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "adult",
+    "vocal_traits": [
+      "commanding",
+      "elegant",
+      "cold",
+      "calculating"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\ningguang\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\ningguang\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Ruthless Empress"
+  },
+  {
+    "id": "genshin_yoimiya",
+    "display_name": "Yoimiya",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "cheerful",
+      "energetic",
+      "warm",
+      "bubbly"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\yoimiya\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\yoimiya\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Bubbly Firework",
+    "reference_transcript": "The loveliest fireworks go along with the most wondrous moments. Tiny little emotions that can easily slip away are captured within these fireworks and passed down in a different form. The notes we give our clients are like a key that awaits those who wish to open a gate to commemorate the past. We at Naganohara are the keepers of that gate.",
+    "reference_duration": 19.085333333333335
+  },
+  {
+    "id": "genshin_noelle",
+    "display_name": "Noelle",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "earnest",
+      "gentle",
+      "devoted",
+      "warm"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\noelle\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\noelle\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Devoted Maid",
+    "reference_transcript": "Whenever I encounter something unexpected, I can't think straight... And whenever I start worrying that I might fail again, my mind goes completely blank...",
+    "reference_duration": 8.961333333333334
+  },
+  {
+    "id": "genshin_xilonen",
+    "display_name": "Xilonen",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "cool",
+      "confident",
+      "energetic"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\xilonen\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\xilonen\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Cool Artisan",
+    "reference_transcript": "The main reason I became a Name Engraver was because both my father and mother, as well as most of my kin, were also Name Engravers. When I was little, my parents would always tell me that of all the tribes in Natlan, only ours could shoulder the responsibility of forging Ancient Names. They hoped that I could also carry on the tradition when I grew older.\\nSo I agreed to take it on — that's really all there is to it.",
+    "reference_duration": 26.481333333333332
+  },
+  {
+    "id": "genshin_layla",
+    "display_name": "Layla",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "shy",
+      "sleepy",
+      "gentle",
+      "nervous"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\layla\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\layla\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Sleepy Student",
+    "reference_transcript": "...Huh, I saw someone who matches that description when I woke up after sleepwalking for the first time. \"Candace,\" huh? Now I know. I still remember the moment I woke up... All of my reports and essays were done. At the time, it felt like... like after pleading to the stars for days and days, now they'd finally heard me, and sent a messenger to help me... I felt so touched!",
+    "reference_duration": 34.13333333333333
+  },
+  {
+    "id": "genshin_beidou",
+    "display_name": "Beidou",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "adult",
+    "vocal_traits": [
+      "bold",
+      "commanding",
+      "brash",
+      "warm"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\beidou\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\beidou\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Pirate Captain",
+    "reference_transcript": "Kazuha? That scallywag actually blocked a strike from the Raiden Shogun outside Tenshukaku! Easier said than done... After the battle he came to the Crux Fleet — said he'd voyage with us a while longer. I was more than happy to oblige. If the day comes when he decides to set off again by himself on the next stage of his journey, I'll send him off with a drink, haha...",
+    "reference_duration": 23.084
+  },
+  {
+    "id": "genshin_lynette",
+    "display_name": "Lynette",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "quiet",
+      "reserved",
+      "calm",
+      "monotone"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\lynette\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\lynette\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Silent Assistant"
+  },
+  {
+    "id": "genshin_yelan",
+    "display_name": "Yelan",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "cool",
+      "mysterious",
+      "sharp",
+      "confident"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\yelan\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\yelan\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Spy Femme Fatale",
+    "reference_transcript": "Someone once warned me to be careful about digging up certain things from the past. Dig too deep and you might find yourself standing in your own grave, they say... Well, I'm not about to stop, least of all because of anything anyone else has to say. Sure, I can't change the facts, but if it's a choice between the cold, hard truth and blissful unawareness, I'll take the former. What about you? Which would you choose?",
+    "reference_duration": 26.508
+  },
+  {
+    "id": "genshin_chasca",
+    "display_name": "Chasca",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "calm",
+      "determined",
+      "reserved"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\chasca\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\chasca\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Quiet Gunslinger",
+    "reference_transcript": "Thank you so much for helping with the Coya situation... I honestly don't know how things would've gone down without you there.\\nShe's nowhere near as hostile toward humans anymore, but it'll still take her some time to get used to them. Old habits die hard.\\nChime, on the other hand? Loves hanging out with the tribe. She gets along really well with Yatlan and the other kids... Heh, watching them play together, it sometimes reminds me of me and Coya when we were little.\\nAnyway, now Mom's the one being difficult... I don't know what's gotten into her recently. She keeps nagging me to build a nest of my own like Coya. And she's all, \"maybe it's time to expand your family even further\"... Where is all this coming from? ...Hmm? What are you smiling about?",
+    "reference_duration": 47.216
+  },
+  {
+    "id": "genshin_kamisato_ayaka",
+    "display_name": "Kamisato Ayaka",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "elegant",
+      "gentle",
+      "refined",
+      "warm"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\kamisato_ayaka\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\kamisato_ayaka\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Graceful Princess",
+    "reference_transcript": "From the moment my mother married my father, she became the mother of the Kamisato household, and with that came all sorts of duties. At the same time, the prestige of the Yashiro Commission brought its own share of responsibility.",
+    "reference_duration": 15.016
+  },
+  {
+    "id": "genshin_nilou",
+    "display_name": "Nilou",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "gentle",
+      "kind",
+      "innocent",
+      "graceful"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\nilou\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\nilou\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Gentle Dancer",
+    "reference_transcript": "\"My life is dance,\" or \"Dance is my life\"... Which phrase is the better way to describe it? Agh, I'm no good at logical things like this. Anyway, I'll just keep on dancing. I want to use my performances to show the beauty of art to more people.",
+    "reference_duration": 20.134666666666668
+  },
+  {
+    "id": "genshin_kachina",
+    "display_name": "Kachina",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "child",
+    "vocal_traits": [
+      "cheerful",
+      "brave",
+      "energetic",
+      "cute"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\kachina\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\kachina\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Plucky Kid",
+    "reference_transcript": "Hello! I'm Kachina, a member of the Children of Echoes. I adore Grainfruits and would love to become more strong, even though I'm still not much of a fighter. Uh... I should probably save all that for later, right? Then, um... Are you hoping to go somewhere? I'm pretty familiar with these parts, so I can show you the way!",
+    "reference_duration": 21.56
+  },
+  {
+    "id": "genshin_clorinde",
+    "display_name": "Clorinde",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "cold",
+      "serious",
+      "noble",
+      "determined"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\clorinde\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\clorinde\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Cold Duelist"
+  },
+  {
+    "id": "genshin_sayu",
+    "display_name": "Sayu",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "child",
+    "vocal_traits": [
+      "sleepy",
+      "lazy",
+      "cute",
+      "blunt"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\sayu\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\sayu\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Sleepy Ninja"
+  },
+  {
+    "id": "genshin_faruzan",
+    "display_name": "Faruzan",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "adult",
+    "vocal_traits": [
+      "prideful",
+      "scholarly",
+      "sharp"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\faruzan\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\faruzan\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Proud Scholar",
+    "reference_transcript": "What is it that you'd like to learn more about? Different forms of pressure-based puzzle mechanisms? The base layer design of Elemental Monuments? Huh, wait... Did you forget to call me \"Madam Faruzan\" just now when you asked your question?",
+    "reference_duration": 12.857333333333333
+  },
+  {
+    "id": "genshin_barbara",
+    "display_name": "Barbara",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "cheerful",
+      "gentle",
+      "caring",
+      "innocent"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\barbara\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\barbara\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Idol Healer"
+  },
+  {
+    "id": "genshin_diona",
+    "display_name": "Diona",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "child",
+    "vocal_traits": [
+      "feisty",
+      "cute",
+      "determined",
+      "grumpy"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\diona\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\diona\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Feisty Cat Girl",
+    "reference_transcript": "Diona, bartender of the Cat's Tail! I charge a hefty fee for private events. Huh? You didn't come here for a drink? Hmm... Then I accept your invitation... I suppose...",
+    "reference_duration": 14.285333333333334
+  },
+  {
+    "id": "genshin_hu_tao",
+    "display_name": "Hu Tao",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "playful",
+      "mischievous",
+      "cheerful",
+      "quirky"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\hu_tao\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\hu_tao\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Quirky Prankster",
+    "reference_transcript": "Try not to dwell too much on all this stuff, okay? There are still two days to go, so check out the street fair and enjoy yourself. You said it yourself, remember? Gotta keep a reasonable work-life balance.",
+    "reference_duration": 2.3106666666666666
+  },
+  {
+    "id": "genshin_sigewinne",
+    "display_name": "Sigewinne",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "child",
+    "vocal_traits": [
+      "gentle",
+      "caring",
+      "sweet",
+      "calm"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\sigewinne\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\sigewinne\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Sweet Nurse"
+  },
+  {
+    "id": "genshin_raiden_shogun",
+    "display_name": "Raiden Shogun",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "adult",
+    "vocal_traits": [
+      "commanding",
+      "cold",
+      "authoritative",
+      "regal"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\raiden_shogun\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\raiden_shogun\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Divine Empress",
+    "reference_transcript": "Yet my reason for fighting redefined my martial prowess and redrew my limits. I now carry the gaze of the myriad of expectant eyes that look to the light in the heavens.",
+    "reference_duration": 15.124
+  },
+  {
+    "id": "genshin_sangonomiya_kokomi",
+    "display_name": "Sangonomiya Kokomi",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "calm",
+      "gentle",
+      "strategic",
+      "soft"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\sangonomiya_kokomi\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\sangonomiya_kokomi\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Quiet Strategist"
+  },
+  {
+    "id": "genshin_collei",
+    "display_name": "Collei",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "shy",
+      "earnest",
+      "nervous",
+      "warm"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\collei\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\collei\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Shy Ranger",
+    "reference_transcript": "After all this time, Lisa still calls me \"Little Collei\" when she writes to me. I feel like by now she... hmm? She calls you \"cutie\"? Hahaha... Sorry, I don't mean to laugh, um... but I must say, that makes me feel a lot better.",
+    "reference_duration": 21.152
+  },
+  {
+    "id": "genshin_chiori",
+    "display_name": "Chiori",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "sharp",
+      "confident",
+      "blunt",
+      "stylish"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\chiori\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\chiori\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Sharp Designer",
+    "reference_transcript": "When I first started conceptualizing the idea of my brand, I reflected on many of my past experiences, and came up with a lot of phrases for the brand's slogan. It's difficult to pick only one phrase for the brand, especially when you realize that every word reflects on a deeply treasured part of yourself... but you can only choose that which best represents you.\\n\"Never admit defeat.\" That's me. That's my brand.",
+    "reference_duration": 31.67866666666667
+  },
+  {
+    "id": "genshin_jean",
+    "display_name": "Jean",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "noble",
+      "determined",
+      "serious",
+      "warm"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\jean\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\jean\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Knight Commander",
+    "reference_transcript": "Sucrose is also a rare talent in the field of alchemy. Under Albedo's mentorship, she is sure to flourish. I am sure her future will be bright. The only thing is... Ahem, I was momentarily lost in thought. It is nothing. Nothing bad, anyway.",
+    "reference_duration": 18.132
+  },
+  {
+    "id": "genshin_candace",
+    "display_name": "Candace",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "noble",
+      "calm",
+      "protective",
+      "warm"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\candace\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\candace\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Desert Guardian",
+    "reference_transcript": "Perhaps it is a testament to the Dendro Archon's benevolence that I, a descendant of the Al-Ahmar bloodline, am able to live peacefully on this land. If so, I suppose I am grateful for this much, but... I am first and foremost a child of the desert.",
+    "reference_duration": 20.659954648526078
+  },
+  {
+    "id": "genshin_xiangling",
+    "display_name": "Xiangling",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "cheerful",
+      "energetic",
+      "passionate"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\xiangling\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\xiangling\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Passionate Chef",
+    "reference_transcript": "If you get a stomach ache, a cup of herbal tea with Silk Flowers will clear it up in no time! Huh? Of course you can trust my herbal remedies! We chefs are expected to know a thing or two about medicine as well, you know!",
+    "reference_duration": 11.912
+  },
+  {
+    "id": "genshin_ganyu",
+    "display_name": "Ganyu",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "gentle",
+      "soft",
+      "diligent",
+      "shy"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\ganyu\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\ganyu\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Diligent Secretary",
+    "reference_transcript": "Thank you for always making time to chat with me. I feel like I must have spoken more after meeting you than I have in the last ten years put together. If I keep going like this... Maybe one day I'll be able to move on to something other than secretarial work. Now that I've got a few hundred years of experience under my belt, I should be able to avoid any more major mistakes.",
+    "reference_duration": 21.861333333333334
+  },
+  {
+    "id": "genshin_emilie",
+    "display_name": "Emilie",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "calm",
+      "elegant",
+      "mysterious",
+      "gentle"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\emilie\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\emilie\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Elegant Perfumer",
+    "reference_transcript": "I once tried to use my Vision to create a plant species that could grow without any nourishment. Unfortunately, my attempts were entirely unsuccessful. It just goes to show, even with the power of a Vision, there's still a limit to what is possible. You can't defy the laws of nature.",
+    "reference_duration": 21.677333333333333
+  },
+  {
+    "id": "genshin_eula",
+    "display_name": "Eula",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "proud",
+      "tsundere",
+      "noble",
+      "sharp"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\eula\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\eula\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Tsundere Noble",
+    "reference_transcript": "Mika's personality hasn't changed one bit since he's been out with the expedition, though his abilities have improved significantly. The Grand Master is clearly making sure nobody neglects their training... Hmm? Mika's unaware of his own improvement? It must be one of his blind spots... or perhaps he's just being humble. Either way, things like this don't escape me. I know my team.",
+    "reference_duration": 27.437333333333335
+  },
+  {
+    "id": "genshin_keqing",
+    "display_name": "Keqing",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "sharp",
+      "determined",
+      "serious",
+      "driven"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\keqing\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\keqing\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Driven Leader",
+    "reference_transcript": "Everything has a certain way it should taste. I won't touch anything that tries to break the mold, so no salted Almond Tofu for me, and no sweetened Lotus Seed and Bird Egg Soup either. It's just a total waste of perfectly good ingredients.",
+    "reference_duration": 15.44
+  },
+  {
+    "id": "genshin_klee",
+    "display_name": "Klee",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "child",
+    "vocal_traits": [
+      "cheerful",
+      "innocent",
+      "energetic",
+      "cute"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\klee\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\klee\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Cute Troublemaker"
+  },
+  {
+    "id": "genshin_shenhe",
+    "display_name": "Shenhe",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "cold",
+      "ethereal",
+      "reserved",
+      "calm"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\shenhe\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\shenhe\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Ice Maiden",
+    "reference_transcript": "The fear of losing the people most important to me, and the desire to save them... This kind of feeling makes my heart ache, I've never experienced anything like it before. It's a burden, yes, but it's also... something to hold onto.",
+    "reference_duration": 18.089333333333332
+  },
+  {
+    "id": "genshin_ei",
+    "display_name": "Ei",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "adult",
+    "vocal_traits": [
+      "gentle",
+      "warm",
+      "curious",
+      "divine"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\ei\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\ei\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Retired Goddess"
+  },
+  {
+    "id": "genshin_rosaria",
+    "display_name": "Rosaria",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "young_adult",
+    "vocal_traits": [
+      "cold",
+      "blunt",
+      "dark",
+      "sardonic"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\rosaria\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\rosaria\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Dark Nun"
+  },
+  {
+    "id": "genshin_fischl",
+    "display_name": "Fischl",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "teen",
+    "vocal_traits": [
+      "dramatic",
+      "theatrical",
+      "quirky",
+      "chuuni"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\fischl\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\fischl\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Chuuni Princess"
+  },
+  {
+    "id": "genshin_arlecchino",
+    "display_name": "Arlecchino",
+    "source_anime": "Genshin Impact",
+    "gender": "female",
+    "age_category": "adult",
+    "vocal_traits": [
+      "cold",
+      "menacing",
+      "calm",
+      "calculating"
+    ],
+    "pitch_range": "mid",
+    "clip_count": 500,
+    "reference_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\arlecchino\\reference.wav",
+    "voice_state_path": "C:\\Programming\\MyProjects\\Anime\\data\\genshin_voices\\arlecchino\\voice_state.safetensors",
+    "preset_voice": null,
+    "archetype": "Cold Villainess",
+    "reference_transcript": "Only when your gaze can pierce through the sea's shimmering surface and look into its frigid depths, will you truly understand the truth of this world.",
+    "reference_duration": 9.7
+  }
+]
