@@ -70,6 +70,26 @@ def _validate_storyboard(storyboard: dict, character_names: set[str]) -> dict:
             if cut.get("focal_character") and cut["focal_character"] not in character_names:
                 cut["focal_character"] = valid_chars[0] if valid_chars else None
 
+            # Enforce: on-screen speaker should be focal_character
+            dialogue = cut.get("dialogue")
+            if dialogue and dialogue.get("text"):
+                speaker = dialogue.get("speaker", "")
+                is_offscreen = dialogue.get("is_offscreen", False)
+                is_narration = dialogue.get("is_narration", False)
+                is_thought = dialogue.get("is_inner_thought", False)
+
+                if (speaker != "Narrator"
+                    and speaker in character_names
+                    and not is_offscreen
+                    and not is_narration
+                    and not is_thought):
+                    # Speaker is on-screen → must be in characters_present and focal
+                    if speaker not in valid_chars:
+                        valid_chars.append(speaker)
+                        cut["characters_present"] = valid_chars
+                    if not cut.get("focal_character") or cut["focal_character"] != speaker:
+                        cut["focal_character"] = speaker
+
             # Coerce dialogue: if string, wrap as narration
             dialogue = cut.get("dialogue")
             if isinstance(dialogue, str):

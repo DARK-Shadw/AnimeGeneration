@@ -7,6 +7,8 @@ import { api } from "@/lib/api";
 import {
   BookOpen,
   Users,
+  Palette,
+  Mic,
   Sparkles,
   Image,
   Volume2,
@@ -22,10 +24,12 @@ import {
 const STAGES = [
   { key: "ingest", label: "Text Ingestion", icon: BookOpen },
   { key: "characters", label: "Character Analysis", icon: Users },
+  { key: "portraits", label: "Portrait Generation", icon: Palette },
+  { key: "voice_enroll", label: "Voice Casting", icon: Mic },
   { key: "scene_parse", label: "Storyboard Creation", icon: Sparkles },
   { key: "image_gen", label: "Image Generation", icon: Image },
   { key: "tts", label: "Voice Acting", icon: Volume2 },
-  { key: "animation", label: "Animation", icon: Film },
+  { key: "video_gen", label: "Video Generation", icon: Film },
   { key: "assembly", label: "Video Assembly", icon: Clapperboard },
   { key: "critic", label: "Quality Review", icon: Star },
 ];

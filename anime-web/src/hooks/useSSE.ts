@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState, useCallback } from "react";
-import { api } from "@/lib/api";
+import { api, API_BASE } from "@/lib/api";
 
 interface SSEProgress {
   status: string;
@@ -35,7 +35,7 @@ export function useSSE(projectId: number | null, jobId: number | null) {
 
         try {
           const res = await fetch(
-            `/api/projects/${projectId}/generate/jobs/${jobId}/stream`,
+            `${API_BASE}/api/projects/${projectId}/generate/jobs/${jobId}/stream`,
             {
               headers: { Authorization: `Bearer ${token}` },
               signal: controller.signal,

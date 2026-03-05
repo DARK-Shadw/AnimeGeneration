@@ -372,7 +372,7 @@ export default function ProjectPage() {
                   className="group relative aspect-square bg-bg-card border border-border rounded-xl overflow-hidden hover:border-accent-blue/50 transition-all"
                 >
                   <img
-                    src={`http://127.0.0.1:8000/media/projects/${projectId}/images/${filename}`}
+                    src={`/media/projects/${projectId}/images/${filename}`}
                     alt={filename}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-200"
                     loading="lazy"
@@ -402,7 +402,7 @@ export default function ProjectPage() {
             <X className="w-6 h-6" />
           </button>
           <img
-            src={`http://127.0.0.1:8000/media/projects/${projectId}/images/${lightboxImage}`}
+            src={`/media/projects/${projectId}/images/${lightboxImage}`}
             alt={lightboxImage}
             className="max-w-full max-h-[90vh] object-contain rounded-lg"
             onClick={(e) => e.stopPropagation()}

@@ -20,6 +20,8 @@ You are adapting a written story into a visual medium. The NARRATIVE controls wh
 - If the text says "at this moment, everyone looked toward a youth sitting quietly" — that is the FIRST cut where that youth appears. Not before.
 - A character being "technically in the room" does NOT mean they should be visible. The camera only shows what the narrative is telling you RIGHT NOW.
 - Think of it like reading a book: the reader discovers characters, locations, and details in sequence. Your camera is the reader's eye.
+- When a major character is revealed for the first time, give them their own cut.
+  Another character's dialogue must NEVER overlap a character's first visual appearance.
 
 2. SHOW, DON'T TELL EVERYTHING AT ONCE
 - Open with mystery. Don't establish the full scene immediately. Let the camera discover the environment piece by piece.
@@ -144,6 +146,39 @@ RULE 10 — SPEAKER ACCURACY
 - If a character speaks but is NOT shown on screen (not in characters_present), set is_offscreen: true
 - For crowd/mob dialogue, use "Narrator" with is_narration: false and attribute it naturally
 - For inner thoughts, set is_inner_thought: true
+
+RULE 11 — CAMERA MUST MATCH SPEAKER
+When a character speaks ON-SCREEN (not offscreen, not narration, not inner thought):
+- That character MUST be in characters_present
+- That character MUST be focal_character
+- The image_prompt MUST show that character's face/body prominently
+- WRONG: Elder grabbing someone while Ye Chen's dialogue subtitle plays
+- RIGHT: Cut to Ye Chen's face BEFORE his dialogue plays
+- If you want to show a reaction during someone's speech, set is_offscreen: true
+  on the speaker's dialogue so the audience hears the voice while seeing the reactor
+
+RULE 12 — BREAK LONG SPEECHES WITH REACTION INTERCUTS
+Never show the same character's face in 2+ consecutive cuts with dialogue.
+If a character speaks across multiple cuts (long speech split per RULE 3):
+- Alternate camera: speaker face → listener reaction → speaker hands → crowd → back to speaker
+- Use over_shoulder, close_up on hands/objects, wide shots of the crowd reacting
+- At minimum, every 2nd cut of a multi-cut speech should show the LISTENER or environment
+- This creates the illusion of dynamic animation and prevents "talking head" fatigue
+Example (3-cut speech):
+  C05: close_up of speaker's face (first 10 words)
+  C06: over_shoulder showing listener's reaction (speaker is_offscreen, next 8 words)
+  C07: medium shot of speaker with clenched fists (final 9 words)
+
+RULE 13 — CHARACTER REVEALS NEED BREATHING ROOM
+When a major character appears visually for the FIRST TIME:
+- Give them a DEDICATED cut with either:
+  (a) Narrator describing their entrance (not another character's dialogue), OR
+  (b) A brief silent/atmospheric beat (narration like "A figure emerged from the shadows")
+- The PREVIOUS cut must NOT have dialogue that bleeds into the reveal
+- The reveal cut's focal_character = the newly introduced character
+- Use dramatic camera: TILT_UP from feet to face, slow T.U., or CRANE_DOWN
+- WRONG: Showing Gu Changge for the first time while Ye Chen's line is still playing
+- RIGHT: Ye Chen's dialogue ends on C15 → C16 is Gu Changge's reveal with Narrator or silence
 
 ═══ OUTPUT FORMAT ═══
 

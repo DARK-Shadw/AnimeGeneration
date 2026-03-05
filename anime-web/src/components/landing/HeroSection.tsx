@@ -59,7 +59,7 @@ export default function HeroSection() {
                 color: i === 3 ? undefined : "inherit",
                 background:
                   i === 3
-                    ? "linear-gradient(135deg, #3b82f6, #8b5cf6, #f43f5e)"
+                    ? "linear-gradient(135deg, #F47521, #FFB347, #EF4444)"
                     : undefined,
                 WebkitBackgroundClip: i === 3 ? "text" : undefined,
                 WebkitTextFillColor: i === 3 ? "transparent" : undefined,

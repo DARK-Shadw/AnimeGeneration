@@ -16,12 +16,12 @@ VOICE_POOLS: dict[tuple[str, str], list[dict]] = {
     ],
     ("male", "adult"): [
         {"name": "en-US-GuyNeural", "rate": "+0%", "pitch": "+0Hz"},
-        {"name": "en-US-DavisNeural", "rate": "+0%", "pitch": "+0Hz"},
-        {"name": "en-US-JasonNeural", "rate": "+0%", "pitch": "+0Hz"},
+        {"name": "en-US-ChristopherNeural", "rate": "+0%", "pitch": "+0Hz"},
+        {"name": "en-US-EricNeural", "rate": "+0%", "pitch": "+0Hz"},
     ],
     ("male", "elder"): [
-        {"name": "en-US-DavisNeural", "rate": "-5%", "pitch": "-10Hz"},
-        {"name": "en-US-TonyNeural", "rate": "-5%", "pitch": "-10Hz"},
+        {"name": "en-US-RogerNeural", "rate": "-5%", "pitch": "-10Hz"},
+        {"name": "en-US-SteffanNeural", "rate": "-5%", "pitch": "-10Hz"},
     ],
     ("female", "child"): [
         {"name": "en-US-AnaNeural", "rate": "+5%", "pitch": "+5Hz"},
@@ -33,15 +33,15 @@ VOICE_POOLS: dict[tuple[str, str], list[dict]] = {
     ("female", "young_adult"): [
         {"name": "en-US-JennyNeural", "rate": "+0%", "pitch": "+0Hz"},
         {"name": "en-US-AriaNeural", "rate": "+0%", "pitch": "+0Hz"},
-        {"name": "en-US-SaraNeural", "rate": "+0%", "pitch": "+0Hz"},
+        {"name": "en-US-EmmaNeural", "rate": "+0%", "pitch": "+0Hz"},
     ],
     ("female", "adult"): [
         {"name": "en-US-AriaNeural", "rate": "+0%", "pitch": "+0Hz"},
-        {"name": "en-US-NancyNeural", "rate": "+0%", "pitch": "+0Hz"},
+        {"name": "en-US-EmmaMultilingualNeural", "rate": "+0%", "pitch": "+0Hz"},
         {"name": "en-US-MichelleNeural", "rate": "+0%", "pitch": "+0Hz"},
     ],
     ("female", "elder"): [
-        {"name": "en-US-NancyNeural", "rate": "-5%", "pitch": "-10Hz"},
+        {"name": "en-US-MichelleNeural", "rate": "-5%", "pitch": "-10Hz"},
     ],
 }
 

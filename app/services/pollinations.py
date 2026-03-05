@@ -197,6 +197,7 @@ async def generate_video(
     duration: int = 5,
     aspect_ratio: str = "16:9",
     image_url: str | None = None,
+    max_retries: int = 3,
 ) -> str:
     """Generate a video via Pollinations API.
 
@@ -207,6 +208,7 @@ async def generate_video(
         duration: Duration in seconds (1-10 for grok-video).
         aspect_ratio: Aspect ratio string.
         image_url: Optional reference image URL for img2vid.
+        max_retries: Max retry attempts on transient errors.
 
     Returns:
         The output_path where the video was saved.
@@ -230,27 +232,48 @@ async def generate_video(
         params["key"] = key
 
     async with _video_semaphore:
-        async with httpx.AsyncClient(timeout=300.0, follow_redirects=True) as client:
-            resp = await client.get(
-                url,
-                params=params,
-                headers=_auth_headers(),
-            )
-            resp.raise_for_status()
+        for attempt in range(max_retries):
+            try:
+                async with httpx.AsyncClient(timeout=300.0, follow_redirects=True) as client:
+                    resp = await client.get(
+                        url,
+                        params=params,
+                        headers=_auth_headers(),
+                    )
 
-            if len(resp.content) < 5000:
-                try:
-                    error_data = resp.json()
-                    raise ValueError(f"Pollinations video API error: {error_data}")
-                except Exception:
-                    pass
+                    if resp.status_code in (429, 500, 502, 503):
+                        delay = 10.0 * (attempt + 1)  # 10s, 20s, 30s
+                        logger.warning(
+                            "Video gen %s (attempt %d/%d), retrying in %.1fs...",
+                            resp.status_code, attempt + 1, max_retries, delay,
+                        )
+                        await asyncio.sleep(delay)
+                        continue
 
-            Path(output_path).parent.mkdir(parents=True, exist_ok=True)
-            with open(output_path, "wb") as f:
-                f.write(resp.content)
+                    resp.raise_for_status()
 
-    logger.info("Generated video via Pollinations/%s (%ds): %s", model, duration, output_path)
-    return output_path
+                    if len(resp.content) < 5000:
+                        try:
+                            error_data = resp.json()
+                            raise ValueError(f"Pollinations video API error: {error_data}")
+                        except (ValueError, Exception):
+                            pass
+
+                    Path(output_path).parent.mkdir(parents=True, exist_ok=True)
+                    with open(output_path, "wb") as f:
+                        f.write(resp.content)
+
+                    logger.info("Generated video via Pollinations/%s (%ds): %s", model, duration, output_path)
+                    return output_path
+
+            except httpx.TimeoutException:
+                logger.warning("Video gen timeout (attempt %d/%d)", attempt + 1, max_retries)
+                if attempt < max_retries - 1:
+                    await asyncio.sleep(10.0 * (attempt + 1))
+                    continue
+                raise
+
+    raise RuntimeError(f"Video generation failed after {max_retries} retries")
 
 
 async def generate_tts(
